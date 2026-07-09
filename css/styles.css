@@ -21,6 +21,7 @@ footer {
 nav {
   grid-column: 3/6;
   text-align: right;
+  white-space: nowrap;
 }
 header {
   grid-row: 1/3;
@@ -34,4 +35,19 @@ a {
   padding: 6px;
   border-radius: 9px;
   font-size: x-large;
+}
+.textbox,
+.Email {
+  background-color: black;
+  border-top: 3px solid aquamarine;
+  margin-top: 4rem;
+  border-left: 3px solid black;
+}
+lable {
+  color: white;
+}
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
 }
